@@ -7,5 +7,5 @@ export async function load () {
     'SELECT * FROM `products`'
     
 );
-  return { products };
+ return { products };
 }
