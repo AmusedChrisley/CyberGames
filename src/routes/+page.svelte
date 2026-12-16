@@ -2,6 +2,7 @@
     Cyber Games!
 </h1> 
 <script>
+ import ProductCard from '#lib/ProductCard.svelte';
     let { data } = $props();
 </script>
 
@@ -9,15 +10,9 @@
 <p>We have {data.products.length} products. </p>
 <pre>{JSON.stringify(data.products, null, 2)}</pre>
 
-<p>
-    {data.products[0].name}:
-    ${data.products[0].price}
-</p>
-<p>
-    {data.products[1].name}:
-    ${data.products[1].price}
-</p>
-<p>
-    {data.products[2].name}:
-    ${data.products[2].price}
-</p>
+
+     <div class="grid gap-4 h-100 flex-1">
+    {#each data.products as product}
+    <ProductCard product={product} />
+    {/each}
+    </div>
