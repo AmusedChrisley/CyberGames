@@ -24,6 +24,7 @@
 		"vite": "^8.3.8"
 	},
 	"dependencies": {
+		"@fontsource-variable/oswald": "5.3.1",
 		"mysql2": "^3.26.6"
 	}
 }

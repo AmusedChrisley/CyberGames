@@ -17,5 +17,6 @@
     <div class="card-body">
         <h2 class="card-title">{product.name}</h2>
         <p class="text-lg font-bold">${product.price}</p>
+        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl">View Trailer</button>
     </div>
 </div>

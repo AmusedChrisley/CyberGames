@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @plugin "daisyui";
+@import '@fontsource-variable/oswald';
 
 
 @plugin "daisyui/theme" {
@@ -36,3 +37,8 @@
   --depth: 1;
   --noise: 1;
 }
+@theme {
+  --font-sans: "Space Grotesk Variable", sans-serif;
+  --font-heading: "VT323", monospace;
+}
+h1, h2, h3, { font-family: var(--font-heading); letter--spacing: 0.02em;}
